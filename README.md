@@ -116,7 +116,8 @@ eight,we tried finding how many rtp pakcte carried the voice which is 804
 ninth,we tried finding for the expiry date which the user already said on the call
 <img src="/home/testimonyuji/Pictures/Screenshots/Screenshot From 2026-11-28 15-05-26.png" alt="Finding expiry date" width="400">
 tenth,we tried finding for the card numbe rbeing said on call,listen to the voip call when u press telephony
-<img src="/home/testimonyuji/Pictures/Screenshots/Screenshot From 2026-11-28 15-07-16.png" alt="fidning card number" width="400">
+<img width="1366" height="768" alt="Screenshot From 2026-11-28 15-07-16" src="https://github.com/user-attachments/assets/c2add235-db59-4f85-a0ba-7264cb6578c0" />
+
  
 
   
